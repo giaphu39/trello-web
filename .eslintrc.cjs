@@ -112,6 +112,13 @@ module.exports = {
 
   // Các rule tuỳ chỉnh
   rules: {
+    //thêm rules của MUI kiểu import, không dùng {} và đi vào đường dẫn 3 levels
+     'no-restricted-imports': [
+      'error',
+      {
+        'patterns': [{ 'regex': '^@mui/[^/]+$' }]
+      }
+    ],
 
     // Chỉ cho phép export component để hỗ trợ Fast Refresh
     'react-refresh/only-export-components': 'warn',
