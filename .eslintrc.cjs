@@ -116,7 +116,7 @@ module.exports = {
      'no-restricted-imports': [
       'error',
       {
-        'patterns': [{ 'regex': '^@mui/[^/]+$' }]
+        patterns: ['^@mui/[^/]+$'] // sửa lại chỗ này rồi reload window lại
       }
     ],
 
